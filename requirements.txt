@@ -1,0 +1,8 @@
+scapy>=2.5
+psutil>=5.9
+requests>=2.31
+cryptography>=41
+dnspython>=2.4
+pyreadline3>=3.4; sys_platform == "win32"
+bleak>=0.21
+zeroconf>=0.130
