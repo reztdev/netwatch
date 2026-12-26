@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>netwatch — Peta Topologi</title>
+<link rel="stylesheet" href="topology.css">
+</head>
+<body>
+<header>
+  <h1>netwatch <span>peta topologi</span></h1>
+  <div id="summary" class="summary">memuat…</div>
+</header>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Cari host / IP / MAC / vendor…">
+  <div class="filters">
+    <button data-filter="all" class="active">Semua</button>
+    <button data-filter="online">Online</button>
+    <button data-filter="offline">Mati</button>
+    <button data-filter="new">Baru</button>
+  </div>
+  <button id="pause">Jeda</button>
+</div>
+<main>
+  <section class="map-wrap">
+    <svg id="map" viewBox="0 0 800 560" role="img" aria-label="Peta topologi jaringan"></svg>
+    <p id="traffic-note" class="note"></p>
+  </section>
+  <aside>
+    <section id="detail" class="detail">
+      <h2>Detail host</h2>
+      <p class="muted">Klik node di peta atau baris di daftar untuk melihat detail.</p>
+    </section>
+    <section class="hosts">
+      <h2>Host</h2>
+      <ul id="host-list"></ul>
+    </section>
+  </aside>
+</main>
+<script src="topology.js"></script>
+</body>
+</html>
